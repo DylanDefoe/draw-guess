@@ -1,0 +1,46 @@
+:root {
+  --bg-base: #fcf7ee;
+  --bg-soft: #efe3cf;
+  --bg-card: #fffcf5;
+  --ink-strong: #241a15;
+  --ink-soft: #5b4f48;
+  --accent: #c95d2a;
+  --accent-strong: #9c3f16;
+  --border: #d7c2ab;
+  --shadow: 0 18px 40px rgba(93, 53, 21, 0.15);
+  --radius-xl: 24px;
+  --radius-md: 16px;
+  --font-body: 'Avenir Next', 'Source Han Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-heading: 'Iowan Old Style', 'Palatino Linotype', 'Source Han Serif SC', serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink-strong);
+  background:
+    radial-gradient(circle at 12% 15%, rgba(244, 203, 139, 0.52) 0, rgba(244, 203, 139, 0) 36%),
+    radial-gradient(circle at 85% 9%, rgba(239, 176, 109, 0.45) 0, rgba(239, 176, 109, 0) 42%),
+    linear-gradient(165deg, var(--bg-base) 0%, var(--bg-soft) 100%);
+  min-height: 100svh;
+  line-height: 1.45;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
